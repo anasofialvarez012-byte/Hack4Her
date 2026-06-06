@@ -1,2 +1,2 @@
-# Hack4Her
+# coca-cola-churn-predictor
 Hack4her
